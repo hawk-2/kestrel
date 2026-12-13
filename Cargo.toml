@@ -1,0 +1,20 @@
+[package]
+name = "kestrel"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "A terminal client for assignments and personal tasks over LMSpec"
+repository = "https://github.com/hawk-2/kestrel"
+
+[dependencies]
+anyhow = "1"
+chrono = "0.4"
+chrono-tz = "0.10"
+crossterm = "0.29"
+html2text = { version = "0.16", default-features = false }
+lmspec = { git = "https://github.com/hawk-2/LMSpec.git", rev = "ab27d5a699c70c78551ed20ecaf217a39f11d4fc" }
+prost-types = "0.14"
+ratatui = { version = "0.30", default-features = false, features = ["crossterm"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+tonic = { version = "0.14", features = ["transport"] }
+url = "2"
